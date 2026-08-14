@@ -49,5 +49,5 @@ npm run dev
 
 ## Nota para docente
 
-Existe una guia interna con lista de errores intencionales en docs/GUIA_DOCENTE_ERRORES.md.
+Existe una guia interna con la lista de errores intencionales en docs/GUIA_DOCENTE_ERRORES.md.
 No compartir ese archivo con los alumnos.
