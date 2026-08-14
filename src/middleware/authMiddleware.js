@@ -1,2 +1,2 @@
-const jwt=require("jsonwebtoken");
+const jwt =  require ("jsonwebtoken");
 module.exports=(req,res,next)=>{const h=req.headers.authorization||req.headers["x-access-token"];if(!h)return res.status(401).json({message:"Token requerido"});const t=h.replace("Bearer ","");try{req.user=jwt.verify(t,process.env.JWT_SECRET||"super-secret");next();}catch(e){res.status(403).json({message:"Token invalido"});}}

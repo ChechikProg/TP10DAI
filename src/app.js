@@ -14,12 +14,13 @@ app.use(morgan("dev"));
 
 app.use("/api/auth", authRoutes);
 app.use("/api/users", userRoutes);
-app.use("/api/users", adminRoutes);
+app.use("/api/users", adminRoutes); 
 
 app.get("/", (req, res) => {
   res.status(200).json({
     status: "ok",
     message: "Operacion Rescate II"
+    
   });
 });
 
